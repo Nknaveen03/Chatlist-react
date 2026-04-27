@@ -1,0 +1,58 @@
+const contacts = [
+  {
+    id: 1,
+    name: "Naveen Kumar",
+    message: "Hey, I am Naveen Kumar, I am a full stack developer.",
+    time: "11:26",
+    starred: true,
+    avatarColor: "#e8a87c",
+    initials: "NK",
+  },
+  {
+    id: 2,
+    name: "Vimal",
+    message: "I will send you all documents as soon a...",
+    time: "12:16",
+    starred: true,
+    avatarColor: "#5a5a7a",
+    initials: "Vk",
+  },
+  {
+    id: 3,
+    name: "Vinoth N",
+    message: "Are you going to trip next week",
+    time: "8:26",
+    starred: true,
+    avatarColor: "#c4a882",
+    initials: "VN",
+  },
+  {
+    id: 4,
+    name: "Leo ",
+    message: "Naan thanda leo,leo das",
+    time: "7:16",
+    starred: true,
+    avatarColor: "#c87941",
+    initials: "L",
+  },
+  {
+    id: 5,
+    name: "Vijay Kumar",
+    message: "We need to discuss the new project.",
+    time: "9:26",
+    starred: true,
+    avatarColor: "#3d5a8a",
+    initials: "VK",
+  },
+  {
+    id: 6,
+    name: "Vetri",
+    message: "Maybe we can start new business in next month.",
+    time: "9:26",
+    starred: true,
+    avatarColor: "#4a9a7c",
+    initials: "V",
+  },
+];
+
+export default contacts;

@@ -1,0 +1,44 @@
+.chat-page {
+  min-height: 100vh;
+  background: #e8ecf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.chat-wrapper {
+  width: 100%;
+  max-width: 480px;
+}
+
+.chat-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #555;
+  background: transparent;
+}
+
+.no-results {
+  padding: 24px 20px;
+  color: #bbb;
+  font-size: 14px;
+  text-align: center;
+}
